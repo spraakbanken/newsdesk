@@ -1,4 +1,24 @@
 - title:
+    swe: Gränssnittsspråk i URLen
+    eng: UI language in the URL
+  body:
+    swe: 'Valt språk för gränssnittet läggs nu som en parameter i URLen, så om du till exempel skickar en länk så ställer Karp om till rätt språk.'
+    eng: 'The selected interface language is now included as a URL parameter, so when you share a link, Karp automatically switches to the correct language.'
+  created: 2026-11-27
+  expires: 2026-12-26
+  tags:
+
+- title:
+    swe: Uppsnabbad sökning
+    eng: Quicker search
+  body:
+    swe: 'Tack vare förbättringar i sökmotorn så går nu bläddringar i utsökt material snabbare, särskilt märkbart då du valt många lexikon.'
+    eng: 'Thanks to improvements to the search engine, browsing search results is now faster, particularly when you have selected multiple dictionaries.'
+  created: 2026-11-27
+  expires: 2026-12-24
+  tags:
+  
+- title:
     swe: Nytt renare utseende
     eng: New cleaner looks
   body:
